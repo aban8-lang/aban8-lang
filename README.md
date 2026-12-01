@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Muhammed Aban 👋
 
-<!--
-**aban8-lang/aban8-lang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### BCA Data Science Student | Aspiring Data Analyst / Data Scientist
 
-Here are some ideas to get you started:
+I'm a Computer Applications student interested in Data Science, Python development, machine learning, and building practical software projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Interests
+- Python and data analysis
+- Pandas and NumPy
+- Machine Learning
+- Data cleaning and visualization
+- Software and web application development
+
+### Featured Projects
+
+**1. Missing-Data Imputation Study**
+- Compared Mean, Median and KNN imputation.
+- Evaluated Random Forest performance under different missing-data conditions.
+- [View Project](https://github.com/aban8-lang/missing-data-imputation-study)
+
+**2. Python Data Pipeline**
+- Built a pipeline for data cleaning, exploratory analysis and visualization.
+- [View Project](https://github.com/aban8-lang/python-data-pipeline)
+
+**3. Carpooling Platform**
+- An ongoing project exploring a carpooling application.
+- [View Project](https://github.com/aban8-lang/Car-pooling20percentagedone)
+
+**4. Shop Management System**
+- An ongoing software project.
+- Repository link to be added when ready.
+
+### Connect
+- GitHub: https://github.com/aban8-lang
